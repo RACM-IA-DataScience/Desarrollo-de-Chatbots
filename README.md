@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — Desarrollo de Chatbots: De Reglas a RAG & LangGraph" width="100%" />
+</p>
+
 # 💬 Desarrollo de Chatbots: De Motores de Reglas a RAG y Grafos de Estado (LangGraph)
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
